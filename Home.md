@@ -1,4 +1,10 @@
 Welcome to the vlcb wiki!
+# ToDo
+* index.html, banner, fonts
+* nav buttons - Rubbings, Brasses, Churches, Notes, Map, quality
+* bootstrap church/brass with 'unknown'
+* list church
+* Add church
 
 # Architecture
 * mongolab - json storage of main objects - https://mongolab.com/
