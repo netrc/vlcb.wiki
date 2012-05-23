@@ -20,5 +20,5 @@ Welcome to the vlcb wiki!
 * http://knockoutjs.com/documentation/introduction.html
 * https://groups.google.com/group/mongoose-orm/browse_thread/thread/19068f141f0bf017
 * Mongo
-** https://www.10gen.com/presentations
-** http://blog.mongodb.org/post/4719358003/getting-started-with-vmware-cloudfoundry-mongodb-and
+    * https://www.10gen.com/presentations
+    * http://blog.mongodb.org/post/4719358003/getting-started-with-vmware-cloudfoundry-mongodb-and
