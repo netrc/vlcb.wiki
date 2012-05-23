@@ -11,7 +11,7 @@ Welcome to the vlcb wiki!
 * pics from flickr/picasa
 * node.js - main http server
 * templates
-** knockout
+    * knockout
 * vps - myhosting.com
 
 ----
