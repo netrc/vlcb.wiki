@@ -12,7 +12,7 @@ Welcome to the vlcb wiki!
 * node.js - main http server
 * templates
 ** knockout
-
+* vps - myhosting.com
 
 ----
 ### Misc Links
