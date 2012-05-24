@@ -18,7 +18,7 @@ Welcome to the vlcb wiki!
 * vps - myhosting.com
 
 # Behind the scenes
-GettingStarted
+[[GettingStarted]]
 ----
 ### Misc Links
 * http://vertx.io/core_manual_js.html#writing-http-clients
