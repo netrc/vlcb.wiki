@@ -10,7 +10,9 @@ Welcome to the vlcb wiki!
 * mongolab - json storage of main objects - https://mongolab.com/
 * pics from flickr/picasa
 * node.js - main http server
-* express - https://github.com/visionmedia/express/wiki
+* connect - http://www.senchalabs.org/connect/
+* express - https://github.com/visionmedia/express/wiki  http://expressjs.com/guide.html#session-support
+* ? passport - https://github.com/jaredhanson/passport-local
 * templates
     * knockout
 * vps - myhosting.com
