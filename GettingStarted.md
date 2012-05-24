@@ -22,3 +22,5 @@ See https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
 Node
 
     # npm install -g express   // into /usr/lib/node_modules/express
+
+iptables for port 80 access...
