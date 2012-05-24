@@ -14,6 +14,8 @@ Welcome to the vlcb wiki!
     * knockout
 * vps - myhosting.com
 
+# Behind the scenes
+[GettingStarted]
 ----
 ### Misc Links
 * http://vertx.io/core_manual_js.html#writing-http-clients
