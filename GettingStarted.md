@@ -18,3 +18,7 @@ See https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
     # wget http://nodejs.tchol.org/repocfg/el/nodejs-stable-release.noarch.rpm
     # yum localinstall --nogpgcheck nodejs-stable-release.noarch.rpm
     # yum install nodejs-compat-symlinks npm
+
+Node
+
+    # npm install -g express   // into /usr/lib/node_modules/express
