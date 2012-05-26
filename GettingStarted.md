@@ -1,5 +1,11 @@
 At VPS:
 
+UNIX
+
+    # // see http://wiki.eclipse.org/Jetty/Howto/Port80
+    # /sbin/iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8080
+
+Git
     $ mkdir .ssh
     $ chmod 700 .ssh
     $ ssh -T git@github.com
@@ -11,7 +17,7 @@ At VPS:
     $ git clone https://netrc@github.com/netrc/vlcb.git
 
 
-Installs
+Node++
 
 See https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
 
@@ -19,8 +25,6 @@ See https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
     # yum localinstall --nogpgcheck nodejs-stable-release.noarch.rpm
     # yum install nodejs-compat-symlinks npm
 
-Node
-
     # npm install -g express   // into /usr/lib/node_modules/express
-
-iptables for port 80 access...
+    # npm install -g mongo
+    # npm install -g mongoose
