@@ -6,6 +6,7 @@ UNIX
     # /sbin/iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8080
 
 Git
+
     $ mkdir .ssh
     $ chmod 700 .ssh
     $ ssh -T git@github.com
