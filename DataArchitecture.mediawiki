@@ -1,4 +1,4 @@
-== Church ==
+=== Church ===
 * name
 * address
 ** Might want a "cityShire" field
@@ -9,6 +9,29 @@
 * note
 ** this will include the pamphlet link, if any
 
+=== Brass ===
+* name
+* church
+** n.b. back link from brass to church name
+* location
+** place inside the church
+* year
+* tags
+* mainpic
+* note
+
+=== Rubbing ===
+* vlcnum, status, brass, name, location, date, mainpic, note
+* * things like style, inscription, framed, condition, foil are in the text of the note
+
+=== Note ===
+* name, tag, date, [versionNum]
+** tag is a category, e.g. About, blog, brass; (n.b. don't need an index here)
+** could be immutable and just add new versions....
+
+=== Pic ===
+* name, tag, index, thumburl, fullurl
+** tag is a category, index is the key back to the item (brass, church)
 
 == Theory ==
 
