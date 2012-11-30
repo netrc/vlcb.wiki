@@ -8,6 +8,7 @@ Welcome to the vlcb wiki!
 
 # Architecture
 * mongolab - json storage of main objects - https://mongolab.com/
+** See DataArchitecture
 * pics from flickr/picasa
 * node.js - main http server
 * connect - http://www.senchalabs.org/connect/
@@ -18,6 +19,7 @@ Welcome to the vlcb wiki!
 * vps - myhosting.com
 
 # Behind the scenes
+
 
 [[GettingStarted]]
 
