@@ -1,4 +1,14 @@
 == Church ==
+* name
+* address
+** Might want a "cityShire" field
+* latlon
+* mainpic
+** ?? maybe just a "thumbpic" reference?
+** or ?? other pics are from pic item 'index' value back to church name
+* note
+** this will include the pamphlet link, if any
+
 
 == Theory ==
 
@@ -6,6 +16,8 @@ MongoDB uses a document structure - a database consists of collections of docume
 
 For VLCB, our collections and documents are semi-structured.
 
+* 1-to-N relationship is held solely by "backrefs" from each N to 1
+* 1-to-1 is held solely by "forward ref" (meaning e.g. from Brass to mainpic)
 
 Seems like the right thing to do is put values like "note" and "pics", which
 are really related to just one thing (a church or brass) into their enclosing doc
