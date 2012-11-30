@@ -1,3 +1,5 @@
+== Structure ==
+
 === Church ===
 * name
 * address
@@ -21,17 +23,33 @@
 * note
 
 === Rubbing ===
-* vlcnum, status, brass, name, location, date, mainpic, note
-* * things like style, inscription, framed, condition, foil are in the text of the note
+* vlcnum
+* name
+* status  ''- ok or unknown''
+* brass
+* location
+* date
+* mainpic
+* note
+** things like style, inscription, framed, condition, foil are in the text of the note
 
 === Note ===
-* name, tag, date, [versionNum]
+* name
+* tag (category?)
+* date
+* ? versionNum
+* data
 ** tag is a category, e.g. About, blog, brass; (n.b. don't need an index here)
 ** could be immutable and just add new versions....
 
 === Pic ===
-* name, tag, index, thumburl, fullurl
+* name
+* tag
+* index
+* thumburl
+* fullurl
 ** tag is a category, index is the key back to the item (brass, church)
+** tag can include "carousel" ? can we search for one str in multiple tags?
 
 == Theory ==
 
