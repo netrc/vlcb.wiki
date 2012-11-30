@@ -1,6 +1,6 @@
-== Church
+== Church ==
 
-== Theory
+== Theory ==
 
 MongoDB uses a document structure - a database consists of collections of documents. Each document can be thought of like a RDBMS row, as the document can have many fields/values. However, the fields can be arbitrarily set per document, and can consist of any type, size, or nested structure. 
 
