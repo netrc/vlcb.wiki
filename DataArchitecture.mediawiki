@@ -1,54 +1,30 @@
 == Structure ==
 
 === Church ===
-* name
-* address
+* name, address, latlon, mainpic, note
 ** Might want a "cityShire" field
-* latlon
-* mainpic
-** ?? maybe just a "thumbpic" reference?
-** or ?? other pics are from pic item 'index' value back to church name
-* note
-** this will include the pamphlet link, if any
+** mainpic ?? maybe just a "thumbpic" reference?
+** mainpic: or ?? other pics are from pic item 'index' value back to church name
+** note: this will include the pamphlet link, if any
 
 === Brass ===
-* name
-* church
-** n.b. back link from brass to church name
-* location
-** place inside the church
-* year
-* tags
-* mainpic
-* note
+* name, church (name), location, year, tags, mainpic
+** church: n.b. back link from brass to church name
+** location: place inside the church
 
 === Rubbing ===
-* vlcnum
-* name
+* vlcnum, name, status, desc, location, date, mainpic, note
 * status  ''- ok or unknown''
 * desc ''- description of the rubbing; colors, framed/uncut; size''
-* brass
-* location
-* date
-* mainpic
-* note
-** things like style, inscription, framed, condition, foil are in the text of the note
+* note: things like style, inscription, framed, condition, foil are in the text of the note
 
 === Note ===
-* name
-* tag (category?)
-* date
-* ? versionNum
-* data
+* name, tag (category?), date, (versionNum), data
 ** tag is a category, e.g. About, blog, brass; (n.b. don't need an index here)
 ** could be immutable and just add new versions....
 
 === Pic ===
-* name
-* tag
-* index
-* thumburl
-* fullurl
+* name, tag (category), index, thumb, full
 ** tag is a category, index is the key back to the item (brass, church)
 ** tag can include "carousel" ? can we search for one str in multiple tags?
 
@@ -66,3 +42,11 @@ are really related to just one thing (a church or brass) into their enclosing do
 (the church doc or brass doc). But that makes updating cumbersome - when changing
 a picture's owner, e.g. a church, you need to update the old owner and the new owner
 doc. By separting into a quasi-"normal" form, you can update in just one place.
+
+==Impementation==
+db2.js - file of database access routines.
+
+Performance: did a test with returning a MongoLab/DB object with _id as is, and _id deleted from properties. The _id property encodes as a very long JSON string; deleting it seems to help performance.
+A simple GET rest/Church/St.%20Peter's
+* with _id : 20-80ms
+* with _id property deleted : 3-8ms
