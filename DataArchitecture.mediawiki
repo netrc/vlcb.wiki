@@ -1,36 +1,36 @@
 = Structure =
 
-=== Church ===
+== Church ==
 * name, address, latlon, mainpic, note
 ** Might want a "cityShire" field
 ** mainpic ?? maybe just a "thumbpic" reference?
 ** mainpic: or ?? other pics are from pic item 'index' value back to church name
 ** note: this will include the pamphlet link, if any
 
-=== Brass ===
+== Brass ==
 * name, church (name), location, year, tags, mainpic
 ** church: n.b. back link from brass to church name
 ** location: place inside the church
 
-=== Rubbing ===
+== Rubbing ==
 * vlcnum, name, status, desc, location, date, mainpic, note
 * status  ''- ok or unknown''
 * desc ''- description of the rubbing; colors, framed/uncut; size''
 * note: things like style, inscription, framed, condition, foil are in the text of the note
 
-=== Note ===
+== Note ==
 * name, tag (category?), date, (versionNum), data
 ** tag is a category, e.g. About, blog, brass; (n.b. don't need an index here)
 ** could be immutable and just add new versions.... (one reason why this is a separate collection (and separate DB wrapper functions) so we can have standard API for getting latest version, getting raw markdown/getting HTML, etc).
 
-=== Pic ===
+== Pic ==
 * name, tag (category), index, thumb, full
 ** tag is a category, index is the key back to the item (brass, church)
 ** tag can include "carousel" ? can we search for one str in multiple tags?
 
 = Use Cases =
 
-==== Blog ====
+== Blog ==
 Uses Notes. Page should show all Blog posts (using "infinite scroll"). Latest 5 (or so) should be expanded fully. These Notes would have "category" == "Blog"
  
 = Theory =
