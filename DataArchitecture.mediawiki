@@ -31,6 +31,9 @@
 == Theory ==
 
 MongoDB uses a document structure - a database consists of collections of documents. Each document can be thought of like a RDBMS row, as the document can have many fields/values. However, the fields can be arbitrarily set per document, and can consist of any type, size, or nested structure. 
+'''Mongo'''
+    * https://www.10gen.com/presentations
+    * http://blog.mongodb.org/post/4719358003/getting-started-with-vmware-cloudfoundry-mongodb-and
 
 For VLCB, our collections and documents are semi-structured.
 
