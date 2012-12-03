@@ -5,6 +5,8 @@ Welcome to the vlcb wiki!
 * bootstrap church/brass with 'unknown'
 * list church
 * Add church
+* Where was that mention of a book/study on styles/workshops of British brasses???
+
 
 == Architecture
 * mongolab - json storage of main objects - https://mongolab.com/ .  See [[DataArchitecture]]
