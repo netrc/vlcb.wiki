@@ -5,7 +5,8 @@
 ** Might want a "cityShire" field
 ** mainpic ?? maybe just a "thumbpic" reference?
 ** mainpic: or ?? other pics are from pic item 'index' value back to church name
-** note: this will include the pamphlet link, if any
+** note: the note will include the pamphlet link, if any; not a separate field
+** note 'theory' below, does not include links to brasses or rubbings....
 
 == Brass ==
 * name, church (name), location, year, tags, mainpic
@@ -64,6 +65,7 @@ Note that MongoDB has man/reduce, which could be used to find relationships. But
 =Impementation Notes=
 db2.js - file of database access routines.
 
+'''Locations''' table. In a truly RDBMS way, I'd have a separate table for "Locations" - RC/basement, Jodi, etc. Just not interested. Keeping this as simple string. Could implement a static drop down list.
 '''Performance''': did a test with returning a MongoLab/DB object with _id as is, and _id deleted from properties. The _id property encodes as a very long JSON string; deleting it seems to help performance.
 A simple GET rest/Church/St.%20Peter's
 * with _id : 20-80ms
