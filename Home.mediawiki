@@ -21,6 +21,7 @@ Welcome to the vlcb wiki!
 * source control at http://github.com
 * ?? how to do jade for small snippets of HTML (see accordion div's!)
 * using jslint to check code
+* infinite scroll for lists of rubbings, blog. Though don't need it now.
 
 [[GettingStarted]]
 
