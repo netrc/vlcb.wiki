@@ -43,10 +43,18 @@ are really related to just one thing (a church or brass) into their enclosing do
 a picture's owner, e.g. a church, you need to update the old owner and the new owner
 doc. By separting into a quasi-"normal" form, you can update in just one place.
 
-==Impementation==
+One-way relationships, such as from Brass to its note could well be implemented as a HAS-A containment. But I think that there's easier separation of functionality for notes (such as markdown/html generation) from keeping all the notes together. This also helps with getting simple lists of data - returning a list of Brasses will be very lightweight; going back and getting a note for a given Brass, one at a time, seems sensible.
+
+Note that this does mean that we will use the MongoDB characteristic of indexing a lot of each "document". (!! How exactly does this work?). We do expect to want to get a fast response when asking for all (or really just the expected one) notes that have to do with Brass X.
+
+Other idea - a separate "relationship" collection, tying everything together (like composite keys). But still, keeping these indexings straight is an extra layer of work, complexity.
+
+Note that MongoDB has man/reduce, which could be used to find relationships. But, this is a relatively small database, no sharding/single node. The point of map'ng queries across nodes just isn't the scale for this use.
+
+==Impementation Notes==
 db2.js - file of database access routines.
 
-Performance: did a test with returning a MongoLab/DB object with _id as is, and _id deleted from properties. The _id property encodes as a very long JSON string; deleting it seems to help performance.
+'''Performance''': did a test with returning a MongoLab/DB object with _id as is, and _id deleted from properties. The _id property encodes as a very long JSON string; deleting it seems to help performance.
 A simple GET rest/Church/St.%20Peter's
 * with _id : 20-80ms
 * with _id property deleted : 3-8ms
