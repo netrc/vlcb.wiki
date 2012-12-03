@@ -9,19 +9,22 @@
 ** note 'theory' below, does not include links to brasses or rubbings....
 
 == Brass ==
-* name, church (name), location, year, tags, mainpic
+* name, church (namelink), location, year, tags, mainpic
 ** church: n.b. back link from brass to church name
 ** location: place inside the church
 
 == Rubbing ==
-* vlcnum, name, status, desc, location, date, mainpic, note
+* vlcnum, brass (namelink) name, status, desc, location, date, mainpic, note
 * status  - ''ok'' or ''unknown'' (used in [[DataQA]] page)
 * desc - description of the rubbing; colors, framed/uncut; size
-* note: things like style, inscription, framed, condition, foil are in the text of the note
+* note: things like style, inscription, framed, condition, foil are in the text of the note. Again, not separate fields. Should be able to search for standard name, e.g. "foil", "knight"
 
 == Note ==
 * name, tag (category?), date, (versionNum), data
 ** tag is a category, e.g. About, blog, brass; (n.b. don't need an index here)
+** name is the 'link' back to church, rubbing, brass.
+** category of About doesn't need a name field value
+** category of Blog uses 'name' field as title of blog entry
 ** could be immutable and just add new versions.... (one reason why this is a separate collection (and separate DB wrapper functions) so we can have standard API for getting latest version, getting raw markdown/getting HTML, etc).
 
 == Pic ==
@@ -31,7 +34,10 @@
 ** could have a caption??
 ** might have a category "Carousel" for the front page carousel. On the other hand, want the front page to load very fast
 = Use Cases =
-
+== Searching ==
+?
+== Sorting ==
+?
 == Blog ==
 Uses Notes. Page should show all Blog posts (using "infinite scroll"). Latest 5 (or so) should be expanded fully. These Notes would have "category" == "Blog"
  
