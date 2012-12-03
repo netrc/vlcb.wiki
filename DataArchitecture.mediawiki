@@ -29,7 +29,7 @@
 
 == Pic ==
 * name, tag (category), index, thumb, full
-** tag is a category, index is the key back to the item (brass, church)
+** tag is a category (Brass, Church), index is the key (name) back to the category item
 ** tag can include "carousel" ? can we search for one str in multiple tags?
 ** could have a caption??
 ** might have a category "Carousel" for the front page carousel. On the other hand, want the front page to load very fast
