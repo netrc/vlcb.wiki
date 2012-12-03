@@ -17,6 +17,8 @@ Welcome to the vlcb wiki!
 * hosting via heroku
 * development at http://c9.io
 * source control at http://github.com
+* ?? how to do jade for small snippets of HTML (see accordion div's!)
+* using jslint to check code
 
 [[GettingStarted]]
 
