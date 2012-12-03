@@ -21,7 +21,3 @@ Welcome to the vlcb wiki!
 [[GettingStarted]]
 
 [[OtherTechThoughts]]
-
-* Mongo
-    * https://www.10gen.com/presentations
-    * http://blog.mongodb.org/post/4719358003/getting-started-with-vmware-cloudfoundry-mongodb-and
