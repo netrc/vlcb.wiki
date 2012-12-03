@@ -23,6 +23,8 @@ Welcome to the vlcb wiki!
 * using jslint to check code
 * infinite scroll for lists of rubbings, blog. Though don't need it now.
 
+[[HTTP and REST]]
+
 [[GettingStarted]]
 
 [[OtherTechThoughts]]
