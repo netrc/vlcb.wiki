@@ -1,6 +1,5 @@
-Main URLs are for the web pages, "/rest/" URLs are for REST interface
-
 = Main URLs =
+For the web pages...
 * main pages /church, /brass, /rubbing - show list of items, accordion opens to show a bit more and a picture
 ** can we edit this stuff??
 * arrow icon to bring up full page... 
@@ -11,6 +10,7 @@ Main URLs are for the web pages, "/rest/" URLs are for REST interface
 * GET rest/:collection/
 ** simple list of all 
 *** BUT HOW DOES SORTING AND SEARCHING WORK???
+*** Also, how to do infinite scroll - get 1-20, 21-40, etc.
 * POST rest/:collection
 ** add '''one''' item
 * GET rest/:collection/:name
@@ -20,3 +20,8 @@ Main URLs are for the web pages, "/rest/" URLs are for REST interface
 * POST rest/:collection/:name/:field
 
 Also need a way to return raw markdown vs HTML markdown. Should be a content encoding thing??
+
+= Session Management =
+? how to get 
+? Need 'public' login to mongolab data ??
+? or set some permissions - anon viewing ok??
