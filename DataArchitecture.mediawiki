@@ -1,4 +1,4 @@
-== Structure ==
+= Structure =
 
 === Church ===
 * name, address, latlon, mainpic, note
@@ -21,13 +21,18 @@
 === Note ===
 * name, tag (category?), date, (versionNum), data
 ** tag is a category, e.g. About, blog, brass; (n.b. don't need an index here)
-** could be immutable and just add new versions....
+** could be immutable and just add new versions.... (one reason why this is a separate collection (and separate DB wrapper functions) so we can have standard API for getting latest version, getting raw markdown/getting HTML, etc).
 
 === Pic ===
 * name, tag (category), index, thumb, full
 ** tag is a category, index is the key back to the item (brass, church)
 ** tag can include "carousel" ? can we search for one str in multiple tags?
 
+= Use Cases =
+
+==== Blog ====
+Uses Notes. Page should show all Blog posts (using "infinite scroll"). Latest 5 (or so) should be expanded fully. These Notes would have "category" == "Blog"
+ 
 = Theory =
 
 MongoDB uses a document structure - a database consists of collections of documents. Each document can be thought of like a RDBMS row, as the document can have many fields/values. However, the fields can be arbitrarily set per document, and can consist of any type, size, or nested structure. 
