@@ -13,17 +13,19 @@ Welcome to the vlcb wiki!
 * node.js - main http server
 * connect - http://www.senchalabs.org/connect/
 * express - https://github.com/visionmedia/express/wiki  http://expressjs.com/guide.html#session-support
-* ? passport - https://github.com/jaredhanson/passport-local
-* templates
-    * knockout
-* vps - myhosting.com
+* ?session mgmt w/ passport - https://github.com/jaredhanson/passport-local
+* templates via Jade
+* hosting via heroku
+* development at http://c9.io
+* source control at http://github.com
 
 [[GettingStarted]]
 
 [[OtherTechThoughts]]
 
-== Misc Links
 * http://vertx.io/core_manual_js.html#writing-http-clients
+* knockout
+* vps - myhosting.com
 * http://knockoutjs.com/documentation/introduction.html
 * https://groups.google.com/group/mongoose-orm/browse_thread/thread/19068f141f0bf017
 * Mongo
