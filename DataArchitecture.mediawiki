@@ -62,6 +62,8 @@ Note that this does mean that we will use the MongoDB characteristic of indexing
 
 Other idea - a separate "relationship" collection, tying everything together (like composite keys). But still, keeping these indexings straight is an extra layer of work, complexity.
 
+Other idea - keep misc data in a key-value generic collection. For example, "Carousel" key (doc) would contain list of pics for the carousel. But is this easier/better than a field in Pics? 
+
 Note that MongoDB has man/reduce, which could be used to find relationships. But, this is a relatively small database, no sharding/single node. The point of map'ng queries across nodes just isn't the scale for this use.
 
 =MongoDB Notes=
