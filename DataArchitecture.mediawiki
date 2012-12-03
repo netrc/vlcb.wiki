@@ -14,8 +14,8 @@
 
 == Rubbing ==
 * vlcnum, name, status, desc, location, date, mainpic, note
-* status  ''- ok or unknown''
-* desc ''- description of the rubbing; colors, framed/uncut; size''
+* status  - ''ok'' or ''unknown'' (used in data Q/A page)
+* desc - description of the rubbing; colors, framed/uncut; size
 * note: things like style, inscription, framed, condition, foil are in the text of the note
 
 == Note ==
