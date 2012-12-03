@@ -7,8 +7,7 @@ Welcome to the vlcb wiki!
 * Add church
 
 == Architecture
-* mongolab - json storage of main objects - https://mongolab.com/
-** See [[DataArchitecture]]
+* mongolab - json storage of main objects - https://mongolab.com/ .  See [[DataArchitecture]]
 * pics from flickr/picasa
 * node.js - main http server
 * connect - http://www.senchalabs.org/connect/
@@ -23,11 +22,6 @@ Welcome to the vlcb wiki!
 
 [[OtherTechThoughts]]
 
-* http://vertx.io/core_manual_js.html#writing-http-clients
-* knockout
-* vps - myhosting.com
-* http://knockoutjs.com/documentation/introduction.html
-* https://groups.google.com/group/mongoose-orm/browse_thread/thread/19068f141f0bf017
 * Mongo
     * https://www.10gen.com/presentations
     * http://blog.mongodb.org/post/4719358003/getting-started-with-vmware-cloudfoundry-mongodb-and
