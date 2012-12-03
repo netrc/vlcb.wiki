@@ -28,12 +28,9 @@
 ** tag is a category, index is the key back to the item (brass, church)
 ** tag can include "carousel" ? can we search for one str in multiple tags?
 
-== Theory ==
+= Theory =
 
 MongoDB uses a document structure - a database consists of collections of documents. Each document can be thought of like a RDBMS row, as the document can have many fields/values. However, the fields can be arbitrarily set per document, and can consist of any type, size, or nested structure. 
-'''Mongo'''
-    * https://www.10gen.com/presentations
-    * http://blog.mongodb.org/post/4719358003/getting-started-with-vmware-cloudfoundry-mongodb-and
 
 For VLCB, our collections and documents are semi-structured.
 
@@ -54,7 +51,11 @@ Other idea - a separate "relationship" collection, tying everything together (li
 
 Note that MongoDB has man/reduce, which could be used to find relationships. But, this is a relatively small database, no sharding/single node. The point of map'ng queries across nodes just isn't the scale for this use.
 
-==Impementation Notes==
+=MongoDB Notes=
+* https://www.10gen.com/presentations
+* http://blog.mongodb.org/post/4719358003/getting-started-with-vmware-cloudfoundry-mongodb-and
+
+=Impementation Notes=
 db2.js - file of database access routines.
 
 '''Performance''': did a test with returning a MongoLab/DB object with _id as is, and _id deleted from properties. The _id property encodes as a very long JSON string; deleting it seems to help performance.
