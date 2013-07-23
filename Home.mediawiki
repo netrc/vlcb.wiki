@@ -25,6 +25,8 @@ Welcome to the vlcb wiki!
 
 [[HTTP and REST]]
 
+[[Cloud9Notes]]
+
 [[GettingStarted]]
 
 [[OtherTechThoughts]]
