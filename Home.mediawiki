@@ -1,4 +1,7 @@
 Welcome to the vlcb wiki!
+
+See [[Design2.0]]
+
 == ToDo
 * index.html, banner, fonts
 * nav buttons - Rubbings, Brasses, Churches, Notes, Map, quality
